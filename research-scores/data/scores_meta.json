@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-11-30T18:46:33Z",
+  "kit_repo": "jkrek17/marine-research",
+  "kit_ref": "main",
+  "kit_sha": "cf951f518ad476e419e5f2bae00366db4e914882",
+  "start": "2026-09-28",
+  "end": "2026-11-22",
+  "weeks_scored": [
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47"
+  ],
+  "run_presets_exit": 0,
+  "presets": {
+    "2026-10-16-pressure-d5-7": "ok",
+    "2026-10-16-warning-forecast": "ok"
+  }
+}
